@@ -1,5 +1,5 @@
 
-from user import User
+from .user import User
 
 
 class Staff(User):
@@ -11,6 +11,5 @@ class Staff(User):
 
     def display_info(self):
         print("Staff ID:", self.staff_id)
-        super().display_info()
         print("Role:", self.role)
-  
+        super().display_info()

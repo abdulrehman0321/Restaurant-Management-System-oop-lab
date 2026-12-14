@@ -1,7 +1,16 @@
 # Restaurant Management System
 
+
+# Restaurant Management System
+
+**Superior University Lahore**
+
+**Semester:** 3rd Semester  
+**Course Project:** Restaurant Management System  
+**Instructor:** Sir Shahzaib
+
 ## Project Overview
-The Restaurant Management System is a Python and MySQL-based application designed to manage restaurant operations efficiently.
+The Restaurant Management System is a Python and MySQL-based application designed to manage restaurant operations efficiently, including users, menu items, orders, reservations, and payments.
 
 ## Team Members
 - Muhammad Abdullah (Team Lead)
@@ -26,4 +35,5 @@ The Restaurant Management System is a Python and MySQL-based application designe
 8 Weeks
 
 ## Project Status
-Planning and System Design
+Week 2 – Development in Progress
+
