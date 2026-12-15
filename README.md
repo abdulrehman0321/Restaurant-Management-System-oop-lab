@@ -1,7 +1,9 @@
+
 # Restaurant Management System
 
 ## Project Overview
-The Restaurant Management System is a Python and MySQL-based application designed to manage restaurant operations efficiently.
+The Restaurant Management System is a Python and MySQL-based application designed to manage restaurant operations efficiently. It helps manage users, menu items, customer orders, table reservations, and payments.
+
 
 ## Team Members
 - Muhammad Abdullah (Team Lead)
